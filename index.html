@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Sudoku</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="game-shell" aria-labelledby="game-title">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Logic board</p>
+          <h1 id="game-title">3D Sudoku</h1>
+        </div>
+        <div class="status" id="status" role="status">Fill the empty cells.</div>
+      </div>
+
+      <div class="layout">
+        <div class="scene" aria-label="Sudoku board">
+          <div class="board" id="board"></div>
+        </div>
+
+        <aside class="panel" aria-label="Game controls">
+          <div class="control-group">
+            <label for="difficulty">Difficulty</label>
+            <select id="difficulty">
+              <option value="easy">Easy</option>
+              <option value="medium" selected>Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="stats">
+            <div>
+              <span>Mistakes</span>
+              <strong id="mistakes">0</strong>
+            </div>
+            <div>
+              <span>Filled</span>
+              <strong id="filled">0/81</strong>
+            </div>
+          </div>
+
+          <div class="buttons">
+            <button type="button" id="newGame">New</button>
+            <button type="button" id="checkBoard">Check</button>
+            <button type="button" id="resetBoard">Reset</button>
+          </div>
+
+          <div class="number-pad" id="numberPad" aria-label="Number pad"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
